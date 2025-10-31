@@ -2,7 +2,9 @@
 
 A complete C++ template-based doubly linked list implementation with comprehensive functionality for educational and practical use.
 
-
+## for Quick start
+- using vs 2022 ==> on run icon ==> select : Double-Linked-List-Class.vcxproj ==> then run
+- using codeblock ==> double click on  ==> Double-Linked-List-Class.cpp(path:  Doubly-Linked-List-DS-Implementation-main\Double-Linked-List-Class.cpp)
 ## Project Description
 
 This project provides a robust template-based doubly linked list implementation in C++ that demonstrates fundamental data structure operations. The `clsDblLinkedList` class offers a complete set of methods for manipulating linked data with bidirectional traversal capabilities.
